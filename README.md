@@ -1,5 +1,18 @@
 # Spor Salonu / PT Studio ve Supplement Bar Operasyon Otomasyonu
 
+## Hızlı başlangıç (Windows)
+
+1. GitHub'da **Code → Download ZIP** ile projeyi indirin.
+2. ZIP'e sağ tıklayıp **Tümünü ayıkla** deyin (ZIP'in içinden çalıştırmayın).
+3. Çıkan klasördeki **`baslat.bat`** dosyasına çift tıklayın. İlk kurulum 5-15 dakika sürebilir.
+4. İstenirse açılan Not Defteri'ne [Google AI Studio](https://aistudio.google.com/apikey) API anahtarınızı `GOOGLE_API_KEY=` satırının sonuna yazıp kaydedin.
+
+Windows **SmartScreen** uyarısı çıkarsa: **Ek bilgi → Yine de çalıştır**.
+
+- **macOS:** `baslat.command` dosyasına çift tıklayın (ilk seferde sağ tık → **Aç**). **Linux:** `./baslat.sh`
+- Kurulum günlüğü: `logs/kurulum.log`
+- Veritabanını sıfırlamak için (Windows): `veritabani_sifirla.bat`
+
 Agentic AI, LLM ve RAG tabanlı, insan onaylı (Human-in-the-Loop) bir küçük işletme otomasyonu prototipi (dönem projesi, ilk sürüm / MVP).
 
 Sistem PT seansı rezervasyonunu ve supplement bar tedarik sürecini yürütür. Para ve taahhüt içeren kararlar (tedarik siparişi, 12 saatten az kalan seans iptali) yalnızca işletme sahibinin onayıyla uygulanır.
