@@ -1,0 +1,10 @@
+.venv/
+venv/
+logs/
+.env
+.env.*
+!.env.example
+data/gym.db
+data/chroma/
+__pycache__/
+.streamlit/secrets.toml
