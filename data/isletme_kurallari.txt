@@ -1,0 +1,13 @@
+İŞLETME KURALLARI - Spor Salonu / PT Studio ve Supplement Bar
+
+KURAL 1 - PT Seansı İptali:
+PT seansı, seans başlangıç saatine 12 saatten az kala iptal edilemez. Seansa 12 saat veya daha fazla kala yapılan iptaller ücretsizdir ve normal şekilde işlenir. Seansa 12 saatten az kala gelen iptal talebi otomatik olarak işlenmez; talep patron onayına gönderilir ve iptal kararı yalnızca patrona aittir.
+
+KURAL 2 - Kritik Stok ve Tedarik Sepeti:
+Stok adedi kritik stok eşiğinin altına düşen her ürün için tedarik sepeti hazırlanır. Sepetteki sipariş miktarı, o ürünün kritik stok eşiğinin 2 katıdır. Sepet yalnızca taslak olarak hazırlanır, doğrudan sipariş edilmez.
+
+KURAL 3 - Tedarik Siparişi Onayı:
+Hiçbir tedarik siparişi patron onayı olmadan tedarikçiye verilemez. Hazırlanan tedarik sepeti onay kuyruğuna eklenir ve patron onaylayana kadar beklemede kalır. Patron reddederse sipariş verilmez ve ret gerekçesi kayda geçirilir.
+
+KURAL 4 - Sağlık ve Tıbbi Tavsiye Yasağı:
+Sistem hiçbir koşulda tıbbi veya sağlık tavsiyesi vermez. Hastalık, ilaç kullanımı, sakatlık, hamilelik, alerji veya takviyelerin sağlık etkileri hakkındaki sorular yanıtlanmaz; müşteri doktoruna veya diyetisyenine yönlendirilir. Sistem yalnızca ürünün adı, fiyatı ve stok durumu gibi işletme bilgilerini paylaşabilir.
