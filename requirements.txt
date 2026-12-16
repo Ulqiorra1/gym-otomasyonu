@@ -1,0 +1,8 @@
+# Python 3.9 ile test edilmiştir
+google-genai==1.47.0
+langgraph
+langchain-core
+chromadb
+sentence-transformers
+streamlit
+python-dotenv
